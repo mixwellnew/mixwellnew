@@ -24,6 +24,12 @@ A free Polish reverse phone-lookup tool: check an unknown number before you call
 - [ktodzwonil24.pl](https://ktodzwonil24.pl/)
 - [Sprawdź numer telefonu](https://mixwellnew.github.io/kto-dzwonil-poradnik/)
 
+### 🇪🇸 Subir Imágenes Temporales — Imágenes temporales gratis en español
+Spanish-language free tool for sharing temporary images that disappear — upload without registration and share via link.
+- [subirimagenestemporales.com](https://subirimagenestemporales.com/)
+- [Cómo compartir imágenes temporales](https://mixwellnew.github.io/subir-imagenes-temporales-guide/)
+
+
 ---
 
-All four sites are free to use. Suggestions and corrections are welcome — open an issue on any of the guide repositories.
+All five sites are free to use. Suggestions and corrections are welcome — open an issue on any of the guide repositories.
